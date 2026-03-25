@@ -1,0 +1,25 @@
+# Окружение и зависимости
+.venv/
+env/
+venv/
+ENV/
+bin/
+lib/
+include/
+
+# Конфиденциальные данные
+.env
+*.env
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Настройки IDE (PyCharm, VS Code)
+.idea/
+.vscode/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
